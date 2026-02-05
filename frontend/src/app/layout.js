@@ -17,7 +17,7 @@ export default function RootLayout({ children }) {
         <ThemeProvider>
           <AuthProvider>
             <Navbar />
-            <main className="flex-grow">
+            <main className="grow">
               {children}
             </main>
             <Footer />
