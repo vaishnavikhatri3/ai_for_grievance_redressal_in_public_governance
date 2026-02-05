@@ -3,6 +3,7 @@ import { AuthProvider } from '@/lib/auth';
 import { ThemeProvider } from '@/lib/theme';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import ChatBot from '@/components/ChatBot';
 
 export const metadata = {
   title: 'Samadhan Setu - AI Grievance Redressal',
@@ -20,6 +21,7 @@ export default function RootLayout({ children }) {
               {children}
             </main>
             <Footer />
+            <ChatBot />
           </AuthProvider>
         </ThemeProvider>
       </body>
